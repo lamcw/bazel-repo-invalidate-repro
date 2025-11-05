@@ -1,0 +1,9 @@
+diff -Naur README.md README.md
+--- README.md	2019-10-03 07:52:14
++++ README.md	2025-11-05 16:17:10
+@@ -1,5 +1,4 @@
+ # Google Test
+-
+ #### OSS Builds Status:
+ 
+ [![Build Status](https://api.travis-ci.org/google/googletest.svg?branch=master)](https://travis-ci.org/google/googletest)
